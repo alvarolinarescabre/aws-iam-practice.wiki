@@ -1,6 +1,6 @@
 # Práctica No. 3
 
-- Creé un política llamado **EC2ReadOnlyRole** que solamente permita la lectura de EC2
+- Creé un política llamada **EC2ReadOnlyRole** que solamente permita la lectura de EC2
 
 ```json
 { 
@@ -20,7 +20,8 @@
 ```
 <br />
 
-- Creé otro permiso que permita asumir el rol **EC2ReadOnlyRole** llamado **AssumeRoleIAM**
+- Creé un rol llamado **AssumeRoleIAM**:
+
 ```json
 { 
   "Version": "2012-10-17",
