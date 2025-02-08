@@ -19,7 +19,7 @@
                  "StringEquals": {
                      "aws:RequestedRegion": "eu-west-1"
                  }
-             }
+               }
 	    }
 	]
 }
