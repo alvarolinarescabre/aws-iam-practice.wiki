@@ -1,4 +1,4 @@
-# Práctica No. 4
+# Práctica No. 3
 
 - Creé un rol llamado **EC2ReadOnlyRole** que solamente permita la lectura de EC2
 
