@@ -1,6 +1,6 @@
 # Práctica No. 3
 
-- Creé un permiso llamado **EC2ReadOnlyRole** que solamente permita la lectura de EC2
+- Creé un política llamado **EC2ReadOnlyRole** que solamente permita la lectura de EC2
 
 ```json
 { 
